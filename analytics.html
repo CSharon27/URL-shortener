@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - Short.ly</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Chart.js for easy canvas charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-link"></i> Short.ly
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="analytics.html" class="active">Analytics</a>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding: 2rem 0;">
+        <div class="stats-grid">
+            <div class="glass-card stat-card">
+                <span class="stat-label">Total Links</span>
+                <span id="total-links" class="stat-value">0</span>
+            </div>
+            <div class="glass-card stat-card">
+                <span class="stat-label">Total Clicks</span>
+                <span id="total-clicks" class="stat-value">0</span>
+            </div>
+            <div class="glass-card stat-card">
+                <span class="stat-label">Top Performer</span>
+                <span id="top-performer" class="stat-value"
+                    style="font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">-</span>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 2rem;">
+            <div class="glass-card">
+                <h3 style="margin-bottom: 1.5rem;">Clicks Over Time (Simulated)</h3>
+                <canvas id="clicksChart"></canvas>
+            </div>
+            <div class="glass-card">
+                <h3 style="margin-bottom: 1.5rem;">Device Distribution (Simulated)</h3>
+                <canvas id="deviceChart"></canvas>
+            </div>
+        </div>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+    <script src="script.js"></script>
+    <script src="footer.js"></script>
+</body>
+
+</html>

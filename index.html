@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Short.ly - Modern URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-link"></i> Short.ly
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="analytics.html">Analytics</a>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Shorten Your Links.<br>Expand Your Reach.</h1>
+            <p>Transform long, ugly URLs into short, memorable links. Track clicks and manage your audience with our
+                powerful tools.</p>
+
+            <div class="shortener-box glass-card">
+                <input type="url" id="hero-url-input" class="url-input" placeholder="Paste your long URL here..."
+                    required>
+                <button id="hero-shorten-btn" class="btn btn-primary">
+                    <i class="fas fa-magic"></i> Shorten Now
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="features container">
+        <div class="features-grid">
+            <div class="glass-card feature-card">
+                <i class="fas fa-bolt feature-icon"></i>
+                <h3>Lightning Fast</h3>
+                <p>Generate secure, short links instantly with our optimized engine.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <i class="fas fa-chart-line feature-icon"></i>
+                <h3>Detailed Analytics</h3>
+                <p>Track clicks, referrers, and audience location in real-time.</p>
+            </div>
+            <div class="glass-card feature-card">
+                <i class="fas fa-shield-alt feature-icon"></i>
+                <h3>Secure & Reliable</h3>
+                <p>Your data and links are encrypted and backed up daily.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+    <script src="footer.js"></script>
+</body>
+
+</html>

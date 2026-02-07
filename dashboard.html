@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Short.ly</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i class="fas fa-link"></i> Short.ly
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="analytics.html">Analytics</a>
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding: 2rem 0;">
+        <div class="glass-card" style="padding: 2rem;">
+            <div class="dashboard-header">
+                <h2><i class="fas fa-columns"></i> Your Links</h2>
+                <div style="display: flex; gap: 1rem;">
+                    <input type="text" id="search-input" class="url-input" placeholder="Search links..."
+                        style="padding: 0.5rem; width: 250px;">
+                    <button id="clear-all-btn" class="btn btn-danger btn-sm">Clear All</button>
+                </div>
+            </div>
+
+            <!-- New Link Input in Dashboard -->
+            <div style="display: flex; gap: 1rem; margin-bottom: 2rem;">
+                <input type="url" id="dashboard-url-input" class="url-input"
+                    placeholder="Paste a long URL to shorten..." required>
+                <button id="dashboard-shorten-btn" class="btn btn-primary">Shorten</button>
+            </div>
+
+            <div class="links-table-container">
+                <table id="links-table">
+                    <thead>
+                        <tr>
+                            <th>Original URL</th>
+                            <th>Short Link</th>
+                            <th>Date</th>
+                            <th>Clicks</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="links-body">
+                        <!-- Links will be injected here via JS -->
+                    </tbody>
+                </table>
+                <div id="empty-state"
+                    style="text-align: center; padding: 2rem; color: var(--text-muted); display: none;">
+                    <i class="fas fa-link" style="font-size: 2rem; margin-bottom: 1rem; opacity: 0.5;"></i>
+                    <p>No links created yet. Start shortening!</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="toast-container" class="toast-container"></div>
+    <script src="script.js"></script>
+    <script src="footer.js"></script>
+</body>
+
+</html>
